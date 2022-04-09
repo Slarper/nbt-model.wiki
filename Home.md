@@ -2,4 +2,4 @@ Welcome to the nbt-model wiki!
 
 I will teach you how to use this mod.
 
-Base Tutorial
+[Base Tutorial](https://github.com/Slarper/nbt-model/wiki/Base-Tutorial)
