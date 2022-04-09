@@ -1,5 +1,3 @@
-# Base
-
 if you want to make a ender_eye look like a apple, how to do it?
 
 
